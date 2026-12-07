@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nextgenleadnetwork.com/sitemap.xml
